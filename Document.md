@@ -5,7 +5,7 @@ Use Doomee to download the files is every simply—often in one line of code!
 Doomee.load("output/", new String[]{"https://www.baidu.com/img/bd_logo1.png"}).start();
 ```
 
-If you want to use specify the number of simultaneous downloads. you can add `.tasks()` function before `.start()`.
+If you want to use specify the number of simultaneous downloads. you can add `.tasks()` function before `.start()`. Default values is 3.
 
 ``` java
 Doomee.load("output/", url[]).tasks(5).start();
