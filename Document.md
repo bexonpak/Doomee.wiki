@@ -18,7 +18,7 @@ Of course, Doomee can also be used in the terminal.
 java -jar Doomee.jar -o="output/" -u="https://www.baidu.com/img/bd_logo1.png"
 ```
 
-More information please check out in `-h`.
+For more information please check out in `-h`.
 
 ```
 java -jar Doomee.jar -h
