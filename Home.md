@@ -2,4 +2,4 @@
 
 Welcome to the Doomee wiki!
 
-![Start to use Doomee in your project!](https://github.com/bexonpak/Doomee/wiki/Document)
+[Start to use Doomee in your project!](https://github.com/bexonpak/Doomee/wiki/Document)
