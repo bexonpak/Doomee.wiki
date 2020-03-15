@@ -11,7 +11,7 @@ If you want to use specify the number of simultaneous downloads. you can add `.t
 Doomee.load("output/", url[]).tasks(5).start();
 ```
 
-## Use Doomee in terminal
+## Using Doomee in terminal
 Of course, Doomee can also be used in the terminal.
 
 ```
